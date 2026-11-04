@@ -9,5 +9,5 @@ tail -n +6 |
 while read -a replies -d ,; do echo ${replies[@]}; done |
 sed /./\!d |
 shuf |
-pr -${2:-4}tw ${COLUMNS:-80} |
+pr -tw ${COLUMNS:-80} --column ${2:-4} |
 less
